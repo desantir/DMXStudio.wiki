@@ -2,7 +2,7 @@ Screen shots of jQuery-based mobile controller - this is a simple jQuery-base HT
 
 Mobile user interface works in PC browser or phone browser (images are from IE9)
 
-The main goal is to allow basic control of the software in a simple phone-friendly user interface.
+The goal is to allow basic control of the software in a simple phone-friendly user interface.
 
 **Venue Page**
 
@@ -18,7 +18,7 @@ The main goal is to allow basic control of the software in a simple phone-friend
 
 **Chase Page**
 
-* Starts and stops scene chaces
+* Starts and stops scene chases
 
 ![Chase page](https://github.com/desantir/DMXStudio/blob/master/wiki_images/mobile_chase.png?raw=true)
 
