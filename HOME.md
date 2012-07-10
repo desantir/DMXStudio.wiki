@@ -16,7 +16,7 @@ DMXStudio is a Windows based DMX controller that is designed to automate lightin
 
 DMX is a robust protocol that controls stage lighting and effects. 
 
-There are many in depth discussions of DMX - [Wikipedia DMX512](http://en.wikipedia.org/wiki/DMX512 is a good place to start.  
+There are many in depth discussions of DMX - [Wikipedia DMX512](http://en.wikipedia.org/wiki/DMX512) is a good place to start.  
 
 **What is Next**
 
@@ -25,6 +25,7 @@ There are many in depth discussions of DMX - [Wikipedia DMX512](http://en.wikipe
 - Improved sound output and analysis (beat detection, BPM, etc)
 - Full fledged GUI for fixture programming (possibly web-based)
 - Improved reliability (restart on failure, better MTBF)
+- The list is endless ...
 
 **Technologies**
 
@@ -40,9 +41,11 @@ If nothing else the code can be used as examples (good or bad) of various Window
 
 **Background**
 
-Why
+This started out as a simple hardware experiment which quickly became less about the hardware and more about the cool stuff you can do in software - especially with information about fixtures and music.  Compared with the low-end Chauvet controller I started using, this software is like rocket science.  This software author is not a stage lighting or music expert so appologies if the program is not up to latest standards in lighting and audio control. However, this software is amazingly fun to use and write!
 
 **Platform**
+
+The software is written in C++ for Microsoft Windows and uses MFC.
 
 **What Do You Need To Use This**
 
