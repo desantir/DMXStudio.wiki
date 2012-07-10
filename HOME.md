@@ -2,12 +2,14 @@
 
 **What Does It Do**
 
-DMXStudio is a Windows based DMX controller that is designed to automate lighting scenes and music.  An entire show of lighting and music can be pre-programmed and run unattended.  The program is focused on automation of various lighting and sound tasks that can be controlled via a mobile device (phone, tablet, laptop).  All fixture programming is done via a simple text-based UI.  Once you get used to the UI it is lightening fast - after all the lights and music do all the talking.
+DMXStudio is a Windows based DMX controller that is designed to automate lighting scenes and music.  An entire show of lighting and music can be pre-programmed to run unattended.  The software is focused on automation of various lighting and sound tasks that can be controlled with a simple mobile device (phone, tablet, laptop).  
+
+All fixture programming is done via a simple text-based UI.  Once you get used to the UI it is lightening fast - after all the lights and music do all the talking.
 
 **Features**
 
 - Controls DMX fixtures in a single DMX universe
-- Use music intensity and beat to change light effects
+- Use music intensity and beat detection to change light effects
 - Provides a mobile-friendly user interface
 - Plays music tracks from Spotify (via add-on)
 - Coordinates lighting scenes with music
