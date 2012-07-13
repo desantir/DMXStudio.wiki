@@ -1,1 +1,0 @@
-How to create the XML-based fixture description file
