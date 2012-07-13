@@ -19,7 +19,8 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 [Mobile Controller](https://github.com/desantir/DMXStudio/wiki/Mobile-Controller) |
 [Music Controller](https://github.com/desantir/DMXStudio/wiki/Music-Controller) |
 [Server UI](https://github.com/desantir/DMXStudio/wiki/Server-Interface) |
-[Fixture Files](https://github.com/desantir/DMXStudio/wiki/Fixture-Files)
+[Fixture Files](https://github.com/desantir/DMXStudio/wiki/Fixture-Files) |
+[Hardware Interface](https://github.com/desantir/DMXStudio/wiki/Hardware-Interface)
 
 **What is DMX**
 
