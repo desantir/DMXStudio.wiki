@@ -27,6 +27,7 @@ There are many in depth discussions of DMX - [Wikipedia DMX512](http://en.wikipe
 - Improved sound output and analysis (beat detection, BPM, etc)
 - Full fledged GUI for fixture programming (possibly web-based)
 - Improved reliability (restart on failure, better MTBF)
+- Support for additional DMX controllers
 - The list is endless ...
 
 **Technologies**
