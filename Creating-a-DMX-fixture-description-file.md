@@ -1,1 +1,0 @@
-How to generate the XML file for a new fixture
