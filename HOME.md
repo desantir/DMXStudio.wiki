@@ -14,6 +14,11 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 - Plays music tracks from Spotify (via add-on)
 - Coordinates lighting scenes with music
 
+**More**
+
+
+
+
 **What is DMX**
 
 DMX is a robust protocol that controls stage lighting and effects. 
