@@ -16,8 +16,8 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 
 **More**
 
-
-
+[Mobile Controller](https://github.com/desantir/DMXStudio/wiki/Mobile-Controller)
+[Music Controller](https://github.com/desantir/DMXStudio/wiki/Music-Controller)
 
 **What is DMX**
 
