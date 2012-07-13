@@ -14,3 +14,8 @@ Parts:
 - 1 100 Ohm resistor	
 - Project box (optional)     http://www.radioshack.com/product/index.jsp?productId=2062280	- Wire / soider /etc
 
+https://github.com/desantir/DMXStudio/blob/master/wiki_images/hardware_completed.jpg?raw=true
+
+https://github.com/desantir/DMXStudio/blob/master/wiki_images/hardware_board.jpg?raw=true
+
+
