@@ -43,7 +43,7 @@ If nothing else the code can be used as examples (good or bad) of various Window
 
 **Background**
 
-This started out as a simple hardware experiment which quickly became less about the hardware and more about the cool stuff you can do in software - especially with information about fixtures and music.  Compared with the low-end Chauvet controller I started using, this software is like rocket science.  This software author is not a stage lighting or music expert so appologies if the program is not up to latest standards in lighting and audio control. However, this software is amazingly fun to use and write!
+This started out as a simple hardware experiment which quickly became less about the hardware and more about the cool stuff you can do in software - especially with information about fixtures and music.  Compared with the low-end Chauvet controller I started using, this software is like rocket science.  This software author is not a stage lighting or music expert so appologies if the program is not up to latest standards in lighting and audio control.
 
 **Platform**
 
