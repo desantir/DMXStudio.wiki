@@ -14,9 +14,9 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 
 **More Information**
 
+[Web UI](https://github.com/desantir/DMXStudio/wiki/Browser-UI) |
 [Mobile Controller](https://github.com/desantir/DMXStudio/wiki/Mobile-Controller) |
 [Music Controller](https://github.com/desantir/DMXStudio/wiki/Music-Controller) |
-[Server UI](https://github.com/desantir/DMXStudio/wiki/Server-Interface) |
 [Fixture Files](https://github.com/desantir/DMXStudio/wiki/Fixture-Files) |
 [Hardware Interface](https://github.com/desantir/DMXStudio/wiki/Hardware-Interface)
 
@@ -25,16 +25,6 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 DMX is a robust protocol that controls stage lighting and effects. 
 
 There are many in depth discussions of DMX - [Wikipedia DMX512](http://en.wikipedia.org/wiki/DMX512) is a good place to start.  
-
-**What is Next**
-
-- Additional music controllers (Rdio, Rhapsody, etc)
-- Improved music-controlled lighting algorithms
-- Improved sound output and analysis (beat detection, BPM, etc)
-- Full fledged GUI for fixture programming (possibly web-based)
-- Improved reliability (restart on failure, better MTBF)
-- Support for additional DMX controllers
-- The list is endless ...
 
 **Technologies**
 
@@ -47,6 +37,7 @@ If nothing else the code can be used as examples (good or bad) of various Window
 - DLLs
 - DMX USB interface
 - Moving fixture animations
+- Rudimentary audio analysis
 
 **Background**
 
