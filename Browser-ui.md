@@ -2,7 +2,23 @@ WEB user Interface
 
 - This is a version 1.0 UI, to provide access to all lighting functions
 - Uses jQuery 1.9.2 and a custom theme and 3 jQuery plugins
+- Most of the Spotify music controller is not exposed in the UI (yet)
 
-Full UI
+# Browser UI
 
 ![Full UI](https://github.com/desantir/DMXStudio/blob/master/wiki_images/web-ui-full.png?raw=true)
+
+Features:
+
+- Access to lighting fixtures, scenes, changes, venue properties, and music controller
+- Collapsable sections
+- Scroll or full tile panels
+
+# Scene Animations
+
+![Scene Animations](https://github.com/desantir/DMXStudio/blob/master/wiki_images/scene-animations.png?raw=true)
+
+# Chase Scenes
+
+![Scene Animations](https://github.com/desantir/DMXStudio/blob/master/wiki_images/chase-scenes.png?raw=true)
+
