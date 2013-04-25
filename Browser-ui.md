@@ -6,7 +6,7 @@ WEB user Interface
 
 # Browser UI
 
-![Full UI](https://github.com/desantir/DMXStudio/blob/master/wiki_images/web-ui-full.png?raw=true)
+(https://github.com/desantir/DMXStudio/blob/master/wiki_images/web-ui-full.png?raw=true)
 
 Features:
 
