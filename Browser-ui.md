@@ -20,5 +20,19 @@ Features:
 
 # Chase Scenes
 
-![Scene Animations](https://github.com/desantir/DMXStudio/blob/master/wiki_images/chase-scenes.png?raw=true)
+![Chase Scenes](https://github.com/desantir/DMXStudio/blob/master/wiki_images/chase-scenes.png?raw=true)
 
+# Frequency Visualizer
+
+![Frequency Visualizer](https://github.com/desantir/DMXStudio/blob/master/wiki_images/frequency-viz.png?raw=true)
+
+# Frequency Visualizer
+
+![Frequency Visualizer](https://github.com/desantir/DMXStudio/blob/master/wiki_images/frequency-viz.png?raw=true)
+
+# Fixture Description
+
+![Fixture Description](https://github.com/desantir/DMXStudio/blob/master/wiki_images/fixture-description.png?raw=true)
+
+- Interactive descriptions 
+-- Click on scene fixture tp copy fixture with all channel settings intact
