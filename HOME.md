@@ -6,11 +6,15 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 
 **Features**
 
-- Controls DMX fixtures in a single DMX universe
+- Controls DMX fixtures in multiple DMX universes (up to 4)
 - Use music intensity and beat detection to change light effects
 - Provides a mobile-friendly user interface
-- Plays music tracks from Spotify (via add-on)
+- Plays music tracks from Spotify (via add-on) and YouTube
 - Coordinates lighting scenes with music
+- Coordinates light colors with YouTube videos
+- Support for Philips Hue lights (keep in mind the slow response of these devices)
+- Multiple built in lighting scene animations and faders
+- Browser-based user interface
 
 **More Information**
 
@@ -38,6 +42,8 @@ If nothing else the code can be used as examples (good or bad) of various Window
 - DMX USB interface
 - Moving fixture animations
 - Rudimentary audio analysis
+- Spotify web API
+- Philips Hue
 
 **Background**
 
@@ -52,6 +58,31 @@ The software is written in C++ for Microsoft Windows and uses MFC.
 - About $20 to create the USB DMX interface
 - The cost of DMX fixture(s) and cables
 - Spotify premium service if you want the music controller
+
+** Build/run requirements **
+
+- Microsoft Visual Studio 2015 or 2017 (community edition)
+- Spotify web API client registration
+- YouTube application registration
+- libspotify ID and libraries (this is used for Spotify playback and can be removed)
+- Download open source JPEG library
+- Windows HTTP service
+- Compatible USB to DMX controller
+- Microsoft Edge, Google Chrome or Firefox browser
+- Updated DMXStudio.ini file (sample provided)
+
+** Installation **
+
+- Successfully build the DMXStudio software with appropriate keys added (see build requirements)
+-- Make sure to add the required JPEG and Spotify libraries
+- Updated the INI file placed in your Windows Users/<name>/Documents/DMXStudio directory
+-- You can run the software without an attached DMX controller to test
+- Windows HTTP service should be enabled and running
+- Register the 4-5 HTTP URLs using a command window with admin privileges
+-- The software will provide the exact command template to use
+-- Unfortunately, the messages are serial so you will need to run the software a few times
+- You can move the software to any machine by simply copying the Release (or Debug) directory in full
+
 
 
 
