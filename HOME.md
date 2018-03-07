@@ -75,13 +75,14 @@ The software is written in C++ for Microsoft Windows and uses MFC.
 
 - Successfully build the DMXStudio software with appropriate keys added (see build requirements)
     - Make sure to add the required JPEG and Spotify libraries
+- Build and test the Spotify controller if desired else turn off the music controller in the DMXStudio.ini file
 - Updated the INI file placed in your Windows Users/<name>/Documents/DMXStudio directory
     - You can run the software without an attached DMX controller to test
 - Windows HTTP service should be enabled and running
 - Register the 4-5 HTTP URLs using a command window with admin privileges
     - The software will provide the exact command template to use
     - Unfortunately, the messages are serial so you will need to run the software a few times
-- You can move the software to any machine by simply copying the Release (or Debug) directory in full
+- You can move the software to any machine by simply copying the Release (or Debug) directory in full and completing the above steps
 
 
 
