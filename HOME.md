@@ -14,6 +14,7 @@ All fixture programming is done via a simple text-based UI.  Once you get used t
 - Coordinates light colors with YouTube videos
 - Support for Philips Hue lights (keep in mind the slow response of these devices)
 - Multiple built in lighting scene animations and faders
+- Support for color palettes
 - Browser-based user interface
 
 **More Information**
